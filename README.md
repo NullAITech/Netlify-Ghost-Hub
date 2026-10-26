@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="assets/hero-banner.svg" alt="Netlify Ghost Hub — Sovereign Architecture Banner" width="100%" />
+</div>
+
+<br />
+
 # Netlify Ghost Hub
 
 A local full-stack control plane for managing Netlify sites, local repo clones, preview containers, media tooling, and reviewer email workflows.
