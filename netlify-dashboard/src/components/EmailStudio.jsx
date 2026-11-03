@@ -54,7 +54,7 @@ const TEMPLATE_PRESETS = {
 
 function escapeHtml(input) {
   return (input || '')
-    .replaceAll('&', '&amp;')
+    .replaceAll('&', '&')
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
