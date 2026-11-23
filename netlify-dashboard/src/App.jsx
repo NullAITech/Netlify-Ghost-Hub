@@ -135,7 +135,8 @@ export default function App() {
       <Box
         component="img"
         src="/ghostbyte.png"
-        alt=""
+        alt="Ghost Byte ambient backdrop"
+        aria-hidden="true"
         sx={{
           position: 'fixed',
           right: { xs: '-160px', md: '-45px' },
@@ -151,7 +152,8 @@ export default function App() {
       <Box
         component="img"
         src="/ghostbyte.png"
-        alt=""
+        alt="Ghost Byte ambient backdrop"
+        aria-hidden="true"
         sx={{
           position: 'fixed',
           right: { xs: '14%', md: '22%' },
@@ -168,7 +170,8 @@ export default function App() {
       <Box
         component="img"
         src="/ghostbyte.png"
-        alt=""
+        alt="Ghost Byte ambient backdrop"
+        aria-hidden="true"
         sx={{
           position: 'fixed',
           left: { xs: '8%', md: '18%' },
@@ -183,7 +186,8 @@ export default function App() {
       <Box
         component="img"
         src="/ghostbyte.png"
-        alt=""
+        alt="Ghost Byte ambient backdrop"
+        aria-hidden="true"
         sx={{
           position: 'fixed',
           left: 0,
@@ -270,7 +274,8 @@ export default function App() {
               <Box
                 component="img"
                 src="/ghostbyte.png"
-                alt=""
+                alt="Ghost Byte ambient backdrop"
+        aria-hidden="true"
                 sx={{
                   position: 'absolute',
                   right: { xs: -40, md: 16 },
@@ -417,6 +422,65 @@ export default function App() {
           </Box>
         )}
       </Container>
+      <Box
+        component="footer"
+        sx={{
+          position: 'relative',
+          zIndex: 2,
+          px: 2,
+          py: 0.75,
+          borderTop: '1px solid rgba(111, 247, 255, 0.14)',
+          bgcolor: 'rgba(5, 9, 20, 0.85)',
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 1,
+          pl: { xs: 8, sm: 9 }
+        }}
+      >
+        <Typography variant="caption" color="text.secondary">
+          Engineered by{' '}
+          <Box
+            component="a"
+            href="https://github.com/1nc0gn30"
+            target="_blank"
+            rel="noopener noreferrer"
+            sx={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Neal Frazier Tech (@1nc0gn30)
+          </Box>{' '}
+          •{' '}
+          <Box
+            component="a"
+            href="https://nullai.tech"
+            target="_blank"
+            rel="noopener noreferrer"
+            sx={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            NullAI Platform
+          </Box>
+        </Typography>
+        <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+          <Box
+            component="a"
+            href="https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X"
+            target="_blank"
+            rel="noopener noreferrer"
+            sx={{ color: '#fbbf24', fontSize: '0.75rem', fontWeight: 600, textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}
+          >
+            ☕ Buy Us a Coffee
+          </Box>
+          <Box
+            component="a"
+            href="solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK"
+            title="Solana Tip Address"
+            sx={{ color: 'text.secondary', fontFamily: 'JetBrains Mono, monospace', fontSize: '0.7rem', textDecoration: 'none', '&:hover': { color: '#6ff7ff' } }}
+          >
+            SOL: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK
+          </Box>
+        </Stack>
+      </Box>
       <Box sx={{ position: 'fixed', left: 14, bottom: 14, zIndex: 2 }}>
         <Button
           size="small"
