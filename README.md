@@ -29,27 +29,27 @@ The frontend is a single-screen, viewport-locked operations UI with three primar
 
 Notable design/system characteristics implemented in code:
 
-- Dark neon visual system with MUI theme overrides in [`netlify-dashboard/src/theme.js`](/home/neo/netlify-dev-hub/netlify-dashboard/src/theme.js).
+- Dark neon visual system with MUI theme overrides in [`netlify-dashboard/src/theme.js`](netlify-dashboard/src/theme.js).
 - "Fixed-screen" UX: content sections scroll internally, while the app frame stays pinned to viewport.
-- Layered ambient visuals and animated ghost motifs in [`netlify-dashboard/src/App.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/App.jsx).
+- Layered ambient visuals and animated ghost motifs in [`netlify-dashboard/src/App.jsx`](netlify-dashboard/src/App.jsx).
 - Function-first component structure:
-  - Site card ops: [`SiteCard.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/components/SiteCard.jsx)
-  - Pod lifecycle/logs: [`GhostControl.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/components/GhostControl.jsx)
-  - Per-site detail workspace: [`SiteWorkspace.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/components/SiteWorkspace.jsx)
-  - SMTP/contact/email builder: [`EmailStudio.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/components/EmailStudio.jsx)
-  - Tools surface: [`ToolsPage.jsx`](/home/neo/netlify-dev-hub/netlify-dashboard/src/components/ToolsPage.jsx)
+  - Site card ops: [`SiteCard.jsx`](netlify-dashboard/src/components/SiteCard.jsx)
+  - Pod lifecycle/logs: [`GhostControl.jsx`](netlify-dashboard/src/components/GhostControl.jsx)
+  - Per-site detail workspace: [`SiteWorkspace.jsx`](netlify-dashboard/src/components/SiteWorkspace.jsx)
+  - SMTP/contact/email builder: [`EmailStudio.jsx`](netlify-dashboard/src/components/EmailStudio.jsx)
+  - Tools surface: [`ToolsPage.jsx`](netlify-dashboard/src/components/ToolsPage.jsx)
 
 ### Backend (FastAPI)
 
 The backend mounts static file roots and composes API domains via routers:
 
-- App factory: [`backend/backend_api/application.py`](/home/neo/netlify-dev-hub/backend/backend_api/application.py)
-- State/config roots: [`backend/backend_api/state.py`](/home/neo/netlify-dev-hub/backend/backend_api/state.py)
+- App factory: [`backend/backend_api/application.py`](backend/backend_api/application.py)
+- State/config roots: [`backend/backend_api/state.py`](backend/backend_api/state.py)
 - Routers:
-  - Sites + metadata + assets + Codex launcher: [`sites.py`](/home/neo/netlify-dev-hub/backend/backend_api/routers/sites.py)
-  - Podman preview control: [`ghost.py`](/home/neo/netlify-dev-hub/backend/backend_api/routers/ghost.py)
-  - SMTP + contacts + send: [`email.py`](/home/neo/netlify-dev-hub/backend/backend_api/routers/email.py)
-  - Utility tools and uploads: [`tools.py`](/home/neo/netlify-dev-hub/backend/backend_api/routers/tools.py)
+  - Sites + metadata + assets + Codex launcher: [`sites.py`](backend/backend_api/routers/sites.py)
+  - Podman preview control: [`ghost.py`](backend/backend_api/routers/ghost.py)
+  - SMTP + contacts + send: [`email.py`](backend/backend_api/routers/email.py)
+  - Utility tools and uploads: [`tools.py`](backend/backend_api/routers/tools.py)
 
 Core backend behavior:
 
