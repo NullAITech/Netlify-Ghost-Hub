@@ -335,7 +335,7 @@ flowchart LR
     end
 
     subgraph Workstation["⚡ Sovereign Workstation"]
-        WEB["https://zoth.nullai.tech<br/>REST API & /health"]
+        WEB["https://zoth.tech<br/>REST API & /health"]
     end
 
     subgraph Studio["🌌 Zoth Studio v2 & ZothOS-Lite"]
@@ -362,8 +362,8 @@ flowchart LR
 
 | Surface | Endpoint / Binary | Capabilities |
 | :--- | :--- | :--- |
-| **Standalone Workstation** | `https://zoth.nullai.tech` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
-| **Zoth Studio v2 Route** | `http://127.0.0.1:3000` | Interactive God-Mode component inside Zoth Studio (`https://zoth.nullai.tech`) |
+| **Standalone Workstation** | `https://zoth.tech` | 100% Free & Open-Access Web Deck, live `/health` & REST telemetry |
+| **Zoth Studio v2 Route** | `http://127.0.0.1:3000` | Interactive God-Mode component inside Zoth Studio (`https://zoth.tech`) |
 | **ZothOS v3.4 CLI & TUI** | `Netlify-Ghost-Hub` / `Netlify-Ghost-Hub-tui` | Global binary in `/usr/local/bin/` with Unicode `U+2800` Braille TUI & `--json` output |
 | **ZothOS-Lite Web Desktop** | `http://127.0.0.1:8145` | Browser-native KDE-style window manager & terminal launcher |
 | **Zoth Obsidian Tracker** | `http://127.0.0.1:8151` | Interactive Obsidian Second Brain vault explorer (`~/Documents/Obsidian Vault/00 Home.md`) |
